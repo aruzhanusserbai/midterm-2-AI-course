@@ -13,7 +13,7 @@ Fingerprint: c51af9ed
 (About half a page: which assistants or tools you used and for what. If you used none, say so.)
 I used Claude Code (Claude Opus 5.5).
 Part 1 and Part 3 numbers: it wrote and ran a short Python script that applies the README formulas (token cost with cache discount, Wilson interval, pᵏ, expected wrong invoices, return, Q-table size). I checked the agent cost by hand: 5496 × 1.20 + 22423 × 0.12 + 1130 × 6.00 = 16065.96, ÷ 1,000,000 = 0.01606596 USD.
-Part 2: it applied the deny, ask, allow rules to the 15 calls and proposed the two rule changes.
+Part 2: it applied the deny, ask, allow rules to the 15 calls and suggested rule changes for C05 and C08. I chose the final version.
 
 ## Part 1: Agent or workflow?
 
