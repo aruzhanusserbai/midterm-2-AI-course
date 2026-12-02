@@ -1,8 +1,8 @@
 # Midterm 2: answers
 
-GitHub username:
-Session code:
-Fingerprint:
+GitHub username: aruzhanusserbai
+Session code: OTTER-82
+Fingerprint: c51af9ed
 
 > Fill in the three lines above from `my_data/DATA.md`. Do not rename headings or table columns: a script reads the numbers.
 > Write only in the empty cells and lines. Rates as 0.85 or 85 %. Numbers without thousands separators, with a
@@ -11,6 +11,9 @@ Fingerprint:
 ## AI-use declaration
 
 (About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used Claude Code (Claude Opus 5.5).
+Part 1 and Part 3 numbers: it wrote and ran a short Python script that applies the README formulas (token cost with cache discount, Wilson interval, pᵏ, expected wrong invoices, return, Q-table size). I checked the agent cost by hand: 5496 × 1.20 + 22423 × 0.12 + 1130 × 6.00 = 16065.96, ÷ 1,000,000 = 0.01606596 USD.
+Part 2: it applied the deny, ask, allow rules to the 15 calls and proposed the two rule changes.
 
 ## Part 1: Agent or workflow?
 
@@ -18,23 +21,23 @@ Fingerprint:
 
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
-| agent | | | | | | |
-| workflow | | | | | | |
+| agent |5496|22423|1130|0.01606596|20.885748|7623.29802|
+| workflow |2060|3462|370|0.00510744|6.639672|2423.48028|
 
 ### 1c. Success on the test invoices
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent |35|0.875|0.7389|0.9454|
+| workflow |34|0.85|0.7093|0.9294|
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent |16|10|9|
+| workflow |16|11|7|
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no): yes
+What that lets you say (one sentence): The intervals overlap, so test set doesn't show that one design is more accurate than the other one and 35 vs 34 correct out of 40 can be just noise.
 
 ### 1d. Reliability
 
